@@ -1,0 +1,3 @@
+Modules Required:
+tabulate
+colorama
